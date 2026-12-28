@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 3 / 238 (1.3%)
+- **Completed:** 4 / 238 (1.7%)
 
 ---
 
@@ -38,7 +38,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Nth Magical Number
 - [x] [Power of Two](./Java/Easy/231. Power of Two/)
 - [x] [Power of Three](./Java/Easy/Power of Three/)
-- [ ] Power of Four
+- [x] [Power of Four](./Java/Easy/342. Power of Four/)
 - [ ] Integer Break
 
 ### 📂 MODULE  2.6: GCD, LCM & EUCLIDEAN ALGORI
